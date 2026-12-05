@@ -1,0 +1,11 @@
+npc:
+  enabled: true
+  name: "&6&lVelora NPC"
+  skin: "Notch"
+  world: "world"
+  update-interval: 20
+
+settings:
+  language: "ar"
+  save-npcs: true
+  show-player-count: true
