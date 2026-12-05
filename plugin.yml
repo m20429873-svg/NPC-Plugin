@@ -1,0 +1,6 @@
+name: VeloraNPC
+version: 1.0
+main: me.velora.npc.VeloraNPC
+api-version: '1.20'
+author: Mohammed
+description: Custom NPC Plugin
